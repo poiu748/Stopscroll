@@ -1,0 +1,4 @@
+-------------------------------------------------------------------------------
+Test set: com.stopscroll.api.family.FamilyControllerTest
+-------------------------------------------------------------------------------
+Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 5.538 s -- in com.stopscroll.api.family.FamilyControllerTest

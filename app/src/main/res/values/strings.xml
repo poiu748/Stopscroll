@@ -1,0 +1,6 @@
+﻿<resources>
+    <string name="app_name">stopScroll</string>
+    <string name="app_limit_accessibility_description">Détecte l’ouverture des applications limitées et les bloque jusqu’au lendemain lorsque leur limite quotidienne est atteinte. StopScroll ne lit pas le contenu des écrans.</string>
+    <string name="usage_alert_channel_name">Alertes de limite</string>
+    <string name="usage_alert_channel_description">Avertit quand une application atteint 80 % de sa limite quotidienne ou sa limite complète.</string>
+</resources>

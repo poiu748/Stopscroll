@@ -1,0 +1,5 @@
+com\stopscroll\api\health\HealthControllerTest.class
+com\stopscroll\api\family\FamilyControllerTest.class
+com\stopscroll\api\health\HealthControllerTest$StubJdbcTemplate.class
+com\stopscroll\api\family\FamilyControllerTest$2.class
+com\stopscroll\api\family\FamilyControllerTest$1.class
